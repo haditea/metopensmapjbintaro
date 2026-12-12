@@ -1,0 +1,6 @@
+{
+  "name": "METOPEN SMA PJ — Metodologi Penelitian",
+  "description": "Panduan terstruktur belajar metodologi penelitian untuk SMA Plus Pembangunan Jaya Bintaro. Dari merumuskan rasa ingin tahu menjadi karya ilmiah yang bermakna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
